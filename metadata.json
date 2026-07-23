@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Hệ Thống Học Tập Thông Minh27.01.2026",
+  "description": "A comprehensive learning management system featuring resource repositories, digital classrooms, live video lessons with collaborative whiteboards, games, and admin management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
